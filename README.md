@@ -1,4 +1,3 @@
-1.12.1316
 ## daily-practice <br>
 My daily coding practice
 
