@@ -1,5 +1,7 @@
-0.
+32.
+
 ## daily-practice <br>
+
 My daily coding practice
 
 ## Day 1
